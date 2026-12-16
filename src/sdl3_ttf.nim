@@ -9,7 +9,7 @@ when defined(windows):
 elif defined(macosx):
   const TtfLibName* = "libSDL3_ttf.dylib"
 else:
-  const TtfLibName* = "libSDL3_ttf.so"
+  const TtfLibName* = "libSDL3_ttf.so(|.0)"
 
 {.push callConv: cdecl, dynlib: TtfLibName.}
 
