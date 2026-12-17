@@ -9,7 +9,7 @@ when defined(windows):
 elif defined(macosx):
   const ImageLibName* = "libSDL3_image.dylib"
 else:
-  const ImageLibName* = "libSDL3_image.so"
+  const ImageLibName* = "libSDL3_image.so(|.0)"
 
 {.push callConv: cdecl, dynlib: ImageLibName.}
 

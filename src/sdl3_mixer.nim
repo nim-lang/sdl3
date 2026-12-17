@@ -11,7 +11,7 @@ when defined(windows):
 elif defined(macosx):
   const MixerLibName* = "libSDL3_mixer.dylib"
 else:
-  const MixerLibName* = "libSDL3_mixer.so"
+  const MixerLibName* = "libSDL3_mixer.so(|.0)"
 
 
 const
